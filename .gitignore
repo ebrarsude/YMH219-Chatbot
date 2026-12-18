@@ -1,0 +1,35 @@
+# Visual Studio / .NET derleme çıktıları
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+TestResults/
+packages/
+*.nupkg
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# API anahtarları ve yerel ayarlar (repoya YÜKLENMEZ)
+appsettings.Development.json
+appsettings.local.json
+*.env
+.env
+apikey.txt
+secrets.json
+
+# Uygulamanın kaydettiği sohbet dosyaları
+*.chat.json
+
+# İşletim sistemi dosyaları
+Thumbs.db
+.DS_Store
